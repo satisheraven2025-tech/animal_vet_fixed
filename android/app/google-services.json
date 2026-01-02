@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "418681979660",
+    "project_id": "animal-vet-ai",
+    "storage_bucket": "animal-vet-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:418681979660:android:e278bafbbda13a777c7f29",
+        "android_client_info": {
+          "package_name": "com.animalvet.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKiItRBC1zlYn88z4_tmKiZGgFTNO7Yrk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
