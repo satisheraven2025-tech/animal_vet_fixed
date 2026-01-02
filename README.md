@@ -1,16 +1,29 @@
-# animal_vet_fixed
+# Animal Vet AI – Remote Area Farmer Support App
 
-A new Flutter project.
+A cross-platform **Flutter mobile app (Android & iOS)** that helps farmers in remote areas detect animal diseases using AI, maintain journals, manage subscriptions, and view veterinary insights.
 
-## Getting Started
+## 🚀 Features Completed
+- Splash & Login UI
+- Disease Search & Image Result Screens
+- Journal & Profile Pages
+- Firebase integrated
+- Android debug build generated (`app-debug.apk`)
 
-This project is a starting point for a Flutter application.
+## ☁ Cloud Build & Publishing Next
+This app will be published using:
+- **GitHub Repository** (current source code storage)
+- **Codemagic / Firebase App Distribution** for online Android & iOS builds
+- **Google Play Store** for Android release
+- **App Store Connect** for iOS release
 
-A few resources to get you started if this is your first Flutter project:
+## Requirements for Publishing
+- Android signing key (for Play Store)
+- Apple Developer account (for iOS App Store)
+- Firebase project configuration (already added)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Need Help?
+If you're setting up cloud builds or adding new features, this repo will be updated continuously.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+Developed for remote area farmers.
